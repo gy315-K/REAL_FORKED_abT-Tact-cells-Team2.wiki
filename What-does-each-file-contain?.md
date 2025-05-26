@@ -11,3 +11,6 @@
   - refined_ATAC.csv :modified table of selected abT and Tact cells from ATAC-seq data to show peaks_IDs and cell type connection in two columns 
 - folder: Descriptive_Stat_ATAC
   - Stat_ATAC.ipynb :Basic descriptive statistics - examining global chromatin signal in different cell types 
+- folder: QC_signal
+  - SortedPopulations_abT-Tact.csv :1st out of 2 spreadsheets from the QC dataset (mmc1) filtered for abT and T.act cells.
+  - ReadStatistics_abT-Tact.csv : 2nd out of 2 spreadsheets from the QC dataset (mmc1) filtered for abT and T.act cells.
