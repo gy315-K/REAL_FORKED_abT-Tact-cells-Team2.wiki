@@ -3,8 +3,10 @@
 - mmc2.csv :raw RNA-seq data
 - filtered_abT_Tact_Stem.csv :selected abT and Tact cells for RNA-seq
 - refFlat :dataset strand information to determine TSS
+- mmc1-QC.xlsx : original QC dataset
 
 # ATAC-seq wrangling branch
+- mmc1-QC.xlsx : original QC dataset
 - folder: ATAC-seq
   - ATAC-seq data.csv :again row ATAC-seq data, don't want to risk deleting it 
   - filtered_ATAC_abT_Tact_Stem.csv :raw ATAC-seq data only for the abT and Tact cells
