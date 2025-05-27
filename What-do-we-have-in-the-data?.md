@@ -2,23 +2,48 @@
 
 ## mmc 1: Quality control (QC)
 
-* column names & explanation:
+### Sorted Populations Spreadsheet
 
-* * ImmGenLab -> name or ID of the lab/group from ImmGen that generated the data
+Column names & explanation:
 
-* * SortingMarkers -> surface markers used to isolate the specific cell population via FACS or similar sorting technique
+  * ImmGenLab -> name or ID of the lab/group from ImmGen that generated the data
+ 
+  * SortingMarkers -> surface markers used to isolate the specific cell population via FACS or similar sorting technique
 
-* * InputCellNumber -> Number of cells used as input for the ATAC-seq protocol
+  * InputCellNumber -> Number of cells used as input for the ATAC-seq protocol
 
-* * PF.reads (pass filter reads) -> number of sequencing reads that passed the quality for ILUMINA (e. g. after removing adapters, low-quality reads)
+  * PF.reads (pass filter reads) -> number of sequencing reads that passed the quality for ILUMINA (e. g. after removing adapters, low-quality reads)
 
-* * %chrM.mapped -> percentage of reads that are mapped to mitochondrial DNA (chrM); high values can indicate low sample quality or cell stress
+  * %chrM.mapped -> percentage of reads that are mapped to mitochondrial DNA (chrM); high values can indicate low sample quality or cell stress
 
-* * Paired.read.after.removing.PCR.duplication -> number of paired-end reads remaining after removing PCR duplicates (which can artificially inflate read counts)
+  * Paired.read.after.removing.PCR.duplication -> number of paired-end reads remaining after removing PCR duplicates (which can artificially inflate read counts)
 
-* * %fragment.1Kb_TSS -> percent of reads (or fragments) that are located within +/- 1 kb of transcription starting sites (TSS) - a metric for open chromatin near genes
+  * %fragment.1Kb_TSS -> percent of reads (or fragments) that are located within +/- 1 kb of transcription starting sites (TSS) - a metric for open chromatin near genes
 
-* * Replicate.cor -> correlation coefficient between this sample and its biological replicate(s), used to assess reproducibility and overall sample quality
+  * Replicate.cor -> correlation coefficient between this sample and its biological replicate(s), used to assess reproducibility and overall sample quality
+
+### Read Statistics Spreadsheet
+
+  * ImmGen.lab.contributed: Which ImmGen laboratory contributed this sample’s data. (Often a string or code naming the lab/group that provided the library.)
+
+  * sample.name: Your library’s unique identifier—must match the SampleName used in the SortedPopulations sheet so you can join or filter by sample.
+
+  * population.name: The cell‐population label (e.g. preT.DN1.Th, T.4.Sp.aCD3+CD40.18hr) indicating exactly which FACS‐sorted subpopulation that library derives from.
+
+  * total.reads: TotalReads: the raw number of sequencing reads generated for this library (before any filtering).
+
+  * overal_ alignment_rate%: %Mapped: the percentage of those reads that successfully aligned to the reference genome.
+
+  * mapped_MAPQ5: Number of reads that mapped with mapping‐quality (MAPQ) ≥ 5—i.e. high‐confidence alignments.
+
+  * reads.after.removing.duplication: Number of reads remaining once PCR‐duplicates have been removed (so each fragment is only counted once).
+
+  * properly_paired.reads: Count of reads where both mates aligned in the correct orientation and insert‐size (a further filter on mapped reads).
+
+  * paired.count: Total number of paired‐end fragments (i.e. read-pairs) detected—regardless of whether they pass the “properly paired” flag.
+
+  * total.Htseq-count.on.genes: Reads assigned to annotated gene features by HTSeq-count. This tells you how many of your mapped fragments overlap known genes (often used more for RNA-seq QC but sometimes tracked for ATAC if you quantify gene‐body accessibility).
+
 
 ## refFlat: Annotations 
 
