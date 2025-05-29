@@ -17,4 +17,16 @@
   - SortedPopulations_abT-Tact.csv : 1st out of 2 spreadsheets from the QC dataset (mmc1) filtered for abT and T.act cells.
   - ReadStatistics_abT-Tact.csv : 2nd out of 2 spreadsheets from the QC dataset (mmc1) filtered for abT and T.act cells.
 
+# tss_distance_analysis branch
 
+Goal: Compute distance from peak centers (ATAC-seq) to closest TSS (from RefFlat) and assess signal behavior across that distance. Also evaluate correlation and trends between signal strength and proximity to TSS.
+
+Files Used:
+
+refFlat : Gene annotations with strand information to determine TSS
+
+ATAC-seq/refined_ATAC.csv : ATAC-seq signal data (with peakID, signal, and summit)
+
+Notebooks:
+
+tss_distance.ipynb
