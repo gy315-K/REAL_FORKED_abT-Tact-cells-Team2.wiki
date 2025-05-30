@@ -1,5 +1,6 @@
 <html><head></head><body><h1>📘 Task A1 &amp; A2: Distance to TSS and Signal Intensity — Full Explanation for Team</h1>
-<p>This document explains everything we did in Tasks A1 and A2. It's written for team members who are new to Python or bioinformatics coding.</p>
+<p>This document explains everything we did in Tasks A1 and A2. 
+</p>
 <hr>
 <h2>🧭 Goal</h2>
 <p>We want to find out whether the distance of ATAC-seq peaks to the <strong>nearest Transcription Start Site (TSS)</strong> has any relationship with their <strong>accessibility signal</strong>. This involves two tasks:</p>
@@ -193,13 +194,6 @@ p-value      = 0.0000
 <p>Interpretation: The farther a peak is from a TSS, the weaker its signal <strong>on average</strong>, but the effect is tiny. Most peaks still vary a lot regardless of TSS proximity.</p>
 </blockquote>
 <hr>
-<h2>🔚 Summary</h2>
-
-Step | Description
--- | --
-Task A1 | Compute TSS-aware distances for each ATAC peak
-Task A2 | Analyze whether peak signal is affected by this distance
-
 
 <hr>
 <h2>🎓 Final Thoughts</h2>
