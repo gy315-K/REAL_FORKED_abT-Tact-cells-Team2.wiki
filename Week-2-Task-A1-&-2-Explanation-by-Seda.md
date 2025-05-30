@@ -208,3 +208,48 @@ p-value      = 0.0000
 <p>You now have <code inline="">distance_to_tss</code> and <code inline="">mean_signal</code> ready for other analyses!</p>
 </li>
 </ul></body></html>
+
+### 📈 What Does ATAC-seq Signal Depend On?
+
+In ATAC-seq data, **signal** reflects how accessible a region of DNA is to enzymatic cleavage and sequencing. It’s influenced by both biological and technical factors.
+
+---
+
+### 🔬 **Biological Factors**
+
+1. **Chromatin Accessibility**
+   - The more “open” a DNA region is (i.e., not tightly wrapped around nucleosomes), the higher the signal.
+   - Promoters and enhancers are typically more accessible and therefore show stronger signals.
+
+2. **Cell Type–Specific Regulation**
+   - Some peaks are only accessible in specific cell types or conditions (e.g., activated T-cells vs. naive T-cells).
+
+3. **Transcription Factor Binding**
+   - DNA regions bound by transcription factors (TFs) often have elevated accessibility—especially if TFs recruit coactivators that open chromatin.
+
+4. **Histone Modifications**
+   - Active histone marks such as H3K27ac (enhancers) and H3K4me3 (promoters) are associated with higher ATAC-seq signals.
+
+5. **Distance to TSS (Transcription Start Site)**
+   - Promoters near TSS often show strong signal, but strong enhancers can also exist far away from the TSS.
+   - In your project, this distance explains only a small part of the variability in signal.
+
+---
+
+### 🧪 **Technical Factors**
+
+1. **GC Content and Mappability**
+   - Regions with extreme GC content or repetitive sequences may have reduced signal due to sequencing or alignment biases.
+
+2. **Read Depth**
+   - Low sequencing depth in a given region can reduce the observed signal, even if it’s biologically active.
+
+3. **Batch Effects / Noise**
+   - Differences in library prep, sequencing batches, or data processing can introduce signal variability that’s not biologically meaningful.
+
+---
+
+### 🧠 Summary
+
+> **Interpretation:** The farther a peak is from a TSS, the weaker its signal on average—but this effect is *very small*. Most peaks vary in signal due to other biological and technical factors.
+
